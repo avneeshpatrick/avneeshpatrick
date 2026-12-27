@@ -68,6 +68,6 @@ To develop strong computational and analytical skills, participate in scientific
 
 📫 Connect With Me
 
-- Email: [Your Email]
+- Email: avneesh.patrick@gmail.com
 
 ⭐ *Exploring biology through computation, one project at a time.*
