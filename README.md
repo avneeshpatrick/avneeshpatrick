@@ -1,4 +1,4 @@
-<h1 align="center">Hi, I'm Avneesh Patrick 
+Hi, I'm Avneesh Patrick 
 
 🧬 **Bioinformatics Student | Aspiring Computational Biologist**
 
